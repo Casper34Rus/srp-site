@@ -977,3 +977,6 @@ th, td {
         display: none !important;
     }
 }
+
+/* Transparent original club emblem in site header */
+body .header .logo img[src*='logo-header-transparent.png'] { background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
