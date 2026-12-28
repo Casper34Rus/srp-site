@@ -106,7 +106,7 @@
     if (!styleLink) {
       styleLink = document.createElement("link");
       styleLink.rel = "stylesheet";
-      styleLink.href = "/css/cookie-consent.css?v=3";
+      styleLink.href = "/css/cookie-consent.css?v=4";
       document.head.appendChild(styleLink);
     }
 
@@ -124,7 +124,7 @@
         '</div>' +
         '<div class="srp-cookie-banner__actions">' +
           '<button type="button" class="srp-cookie-banner__button srp-cookie-banner__button--accept" data-consent-accept>Разрешить</button>' +
-          '<button type="button" class="srp-cookie-banner__button srp-cookie-banner__button--reject" data-consent-reject>Без аналитики</button>' +
+          '<button type="button" class="srp-cookie-banner__button srp-cookie-banner__button--reject" data-consent-reject aria-label="Без аналитики — отказаться от сбора статистики"><span class="srp-cookie-reject-icon" aria-hidden="true">&times;</span><span>Без аналитики</span></button>' +
         '</div>' +
       '</div>';
 

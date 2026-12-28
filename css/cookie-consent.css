@@ -57,3 +57,13 @@
   .srp-cookie-banner__actions { margin-top: 10px; }
   .srp-cookie-banner__button { min-height: 36px; flex: 1; }
 }
+
+.srp-cookie-reject-icon { display: none; }
+@media (max-width: 680px) {
+  .srp-cookie-banner { box-sizing: border-box; padding: 58px 16px 16px; max-height: 45dvh; overflow-y: auto; bottom: max(9px, env(safe-area-inset-bottom)); }
+  .srp-cookie-banner__copy p { font-size: 13px; line-height: 1.55; }
+  .srp-cookie-banner__actions { margin-top: 14px; }
+  .srp-cookie-banner__button--accept { width: 100%; min-height: 48px; font-size: 14px; }
+  .srp-cookie-banner__button--reject { position: absolute; top: 6px; right: 12px; min-height: 44px; display: inline-flex; align-items: center; gap: 7px; padding: 8px; border: 0; font-size: 12px; }
+  .srp-cookie-reject-icon { display: inline; font-size: 24px; line-height: 1; }
+}
