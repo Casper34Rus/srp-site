@@ -1,0 +1,15 @@
+.srp-snow {position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90;overflow:hidden}
+.srp-snow i {position:absolute;top:-16px;border-radius:50%;background:#fff;box-shadow:0 0 5px #cceaff;animation:srp-fall linear infinite;opacity:.65}
+@keyframes srp-fall {to {transform:translate3d(35px,calc(100vh + 30px),0)}}
+.srp-holiday .hero {isolation:isolate;overflow:hidden}
+.srp-holiday-decor {position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.srp-holiday-garland {position:absolute;top:0;left:0;width:100%;height:clamp(45px,6vw,95px);overflow:visible}
+.srp-holiday-greeting {position:absolute;top:13%;left:27%;width:26%;text-align:center;font-family:Georgia,serif;font-style:italic;font-size:clamp(22px,3.8vw,65px);line-height:1.04;color:#ffdd85;text-shadow:0 2px 6px #06152d,0 0 18px #b7863466;transform:rotate(-7deg)}
+.srp-holiday-greeting strong {display:block;font-size:1.3em;font-weight:normal}
+.srp-holiday-hat {position:absolute;top:4%;left:4%;width:15%;height:auto;transform:rotate(-14deg)}
+.srp-holiday .hero>.container,.srp-holiday .hero>.hero-buttons {z-index:3}
+.srp-holiday-strip {background:linear-gradient(100deg,#b58a36,#f8df92,#b58a36)!important;color:#142039!important}
+.srp-holiday-bulb {animation:srp-glow 2.8s ease-in-out infinite alternate}
+@keyframes srp-glow {to {opacity:.55}}
+@media(max-width:768px){.srp-holiday-greeting{top:9%;left:29%;font-size:clamp(15px,4vw,30px)}.srp-holiday-hat{top:3%;left:4%;width:15%}.srp-holiday-garland{height:38px}}
+@media(prefers-reduced-motion:reduce){.srp-snow{display:none}.srp-holiday-bulb{animation:none}}
