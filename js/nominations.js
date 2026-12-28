@@ -2,7 +2,16 @@
     const container = document.getElementById("awards-container");
     try {
         const str = window.BACKUP_DATA.letopis.data.nominations_json_srp_kids;
-        const nominations = JSON.parse(str);
+        const categoryOrder = ['mvp сезона', 'железная воля', 'открытие сезона', 'прогресс года'];
+        const rank = title => {
+            const index = categoryOrder.indexOf(String(title).trim().toLowerCase());
+            return index < 0 ? categoryOrder.length : index;
+        };
+        const nominations = JSON.parse(str).sort((a, b) =>
+            Number(b.year) - Number(a.year) ||
+            rank(a.title) - rank(b.title) ||
+            String(a.title).localeCompare(String(b.title), 'ru')
+        );
         
         container.innerHTML = "";
 
