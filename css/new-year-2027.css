@@ -19,3 +19,13 @@ body.srp-premium-page.srp-holiday:not(.archive-page) .hero>.hero-buttons .btn{po
 body.srp-premium-page.srp-holiday:not(.archive-page) .hero>.hero-buttons .btn:nth-child(2){left:auto!important;color:#f8df92!important;background:#102d50!important}
 }
 @media(prefers-reduced-motion:reduce){.srp-snow{display:none}}
+
+/* Approved 2:1 holiday photographs: match their baked-in CTA positions. */
+@media(min-width:769px){
+body.srp-premium-page.srp-holiday-photo:not(.archive-page) .hero>.hero-buttons .btn{top:91.7%;height:6.2%!important}
+body.srp-premium-page.srp-holiday-photo:not(.archive-page) .hero>.hero-buttons .btn:first-child{left:4%;width:23.8%!important}
+body.srp-premium-page.srp-holiday-photo:not(.archive-page) .hero>.hero-buttons .btn:nth-child(2){left:28.6%;width:23.8%!important}
+}
+@media(max-width:768px){
+body.srp-premium-page.srp-holiday-photo:not(.archive-page) .srp-holiday-banner{clip-path:inset(0 0 43% 0);margin-bottom:-21.5vw}
+}
