@@ -29,3 +29,8 @@ body.srp-premium-page.srp-holiday-photo:not(.archive-page) .hero>.hero-buttons .
 @media(max-width:768px){
 body.srp-premium-page.srp-holiday-photo:not(.archive-page) .srp-holiday-banner{clip-path:inset(0 0 43% 0);margin-bottom:-21.5vw}
 }
+
+@media(max-width:768px){
+body.srp-premium-page.srp-holiday:not(.archive-page) .hero>.hero-buttons .btn:first-child{left:auto!important;width:100%!important;max-width:none!important;white-space:normal!important;text-align:center!important;overflow:visible!important}
+body.srp-premium-page.srp-holiday:not(.archive-page) .hero>.container{top:auto!important;left:auto!important;transform:none!important}
+}
