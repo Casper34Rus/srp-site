@@ -10,232 +10,38 @@
     
     <link rel="stylesheet" href="css/style.css">
 <style>
-        /* Встроенные стили для надежности, чтобы ничего не сломалось */
-        /* SPORT-REVYU APP LAUNCH PRESENTATION */
-
-        .srp-app-launch {
-            background: linear-gradient(
-                145deg,
-                #10182b 0%,
-                #15233c 52%,
-                #10182b 100%
-            );
-            border: 1px solid rgba(255, 215, 0, 0.32);
-            border-radius: 20px;
-            padding: clamp(26px, 5vw, 60px);
-            margin: 35px auto 40px;
-            max-width: 1120px;
-            box-sizing: border-box;
-            box-shadow: 0 18px 44px rgba(0, 0, 0, .25);
-        }
-
-        .srp-app-launch__eyebrow {
-            color: #ffd700;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-            text-align: center;
-            margin-bottom: 16px;
-        }
-
-        .srp-app-launch__title {
-            color: #fff;
-            font-size: clamp(28px, 4.5vw, 46px);
-            line-height: 1.17;
-            font-weight: 800;
-            text-align: center;
-            margin: 0 auto 18px;
-            max-width: 850px;
-        }
-
-        .srp-app-launch__description {
-            color: #d8e1ee;
-            font-size: 16px;
-            line-height: 1.75;
-            text-align: center;
-            margin: 0 auto 36px;
-            max-width: 740px;
-        }
-
-        .srp-app-launch__grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 16px;
-            margin-bottom: 34px;
-        }
-
-        .srp-app-launch__feature {
-            display: flex;
-            align-items: flex-start;
-            gap: 15px;
-            min-width: 0;
-            box-sizing: border-box;
-            background: rgba(255, 255, 255, .035);
-            border: 1px solid rgba(255, 255, 255, .11);
-            border-radius: 13px;
-            padding: 22px;
-        }
-
-        .srp-app-launch__feature:last-child:nth-child(odd) {
-            grid-column: 1 / -1;
-        }
-
-        .srp-app-launch__check {
-            flex-shrink: 0;
-            display: inline-flex;
-            justify-content: center;
-            align-items: center;
-            width: 34px;
-            height: 34px;
-            border: 1px solid rgba(255, 215, 0, .45);
-            border-radius: 10px;
-            color: #ffd700;
-            font-size: 20px;
-            font-weight: bold;
-            background: rgba(255, 215, 0, .065);
-        }
-
-        .srp-app-launch__feature h3 {
-            color: #fff;
-            font-size: 17px;
-            font-weight: 700;
-            line-height: 1.4;
-            margin: 0 0 7px;
-        }
-
-        .srp-app-launch__feature p {
-            color: #b6c4d8;
-            font-size: 14px;
-            line-height: 1.55;
-            margin: 0;
-        }
-
-        .srp-app-launch__action {
-            text-align: center;
-            border-top: 1px solid rgba(255,255,255,.1);
-            padding-top: 30px;
-        }
-
-        .srp-app-launch__download {
-            display: block;
-            width: 100%;
-            max-width: 460px;
-            min-height: 58px;
-            box-sizing: border-box;
-            margin: 0 auto;
-            padding: 16px 22px;
-            border: 1px solid rgba(255,215,0,.55);
-            border-radius: 12px;
-            background: linear-gradient(135deg, #b99a36, #947622);
-            color: #10182b;
-            font-family: inherit;
-            font-size: 17px;
-            font-weight: 800;
-            text-align: center;
-            cursor: not-allowed;
-            opacity: .78;
-            box-shadow: none;
-        }
-
-        .srp-app-launch__download:disabled {
-            color: #10182b;
-            -webkit-text-fill-color: #10182b;
-        }
-
-        .srp-app-launch__note {
-            color: #b6c4d8;
-            font-size: 13px;
-            line-height: 1.5;
-            text-align: center;
-            margin: 15px 0 0;
-        }
-
-        @media (max-width: 768px) {
-            .srp-app-launch__grid {
-                grid-template-columns: 1fr;
-            }
-
-            .srp-app-launch__feature:last-child:nth-child(odd) {
-                grid-column: auto;
-            }
-
-            .srp-app-launch__feature {
-                padding: 18px;
-            }
-
-            .srp-app-launch__download {
-                font-size: 15px;
-            }
-        }
-
-        /* Утверждённый логотип ФутСферы: без изменения пропорций и фирменной графики. */
-        .srp-futsfera-hero { max-width: 1080px; margin: 0 auto; padding: 14px 12px 10px; }
-        .srp-futsfera-logo {
-            display: block;
-            width: 100%;
-            max-width: 1040px;
-            height: auto;
-            margin: 0 auto 22px;
-            object-fit: contain;
-            border-radius: 14px;
-        }
-        .srp-futsfera-hero p {max-width: 790px; color: #d8e5f2;}
-        .srp-futsfera-visually-hidden {
-            position: absolute !important;
-            width: 1px !important;
-            height: 1px !important;
-            padding: 0 !important;
-            margin: -1px !important;
-            overflow: hidden !important;
-            clip: rect(0, 0, 0, 0) !important;
-            white-space: nowrap !important;
-            border: 0 !important;
-        }
-        @media (max-width:600px) {
-            .srp-futsfera-hero {padding: 10px 0 0;}
-            .srp-futsfera-logo {border-radius: 8px; margin-bottom: 16px;}
-            .srp-futsfera-hero p {font-size: 15px; line-height: 1.65;}
-        }
-        /* Отдельная айдентика ФутСферы внутри страницы приложения */
-        .app-hero h1 { color: #19bfff; }
-        .srp-app-launch { border-color: rgba(25,191,255,.34); }
-        .srp-app-launch__eyebrow { color: #19bfff; }
-        .srp-app-launch__check {
-            border-color: rgba(25,191,255,.4);
-            color: #19bfff;
-            background: rgba(25,191,255,.075);
-            font-size: 14px;
-        }
-        .srp-app-launch__feature--pillar { min-height: 240px; }
-        .srp-app-launch__tag {
-            display: inline-block;
-            color: #9feaff;
-            font-size: 11px;
-            border: 1px solid rgba(25,191,255,.4);
-            border-radius: 6px;
-            padding: 3px 7px;
-            vertical-align: middle;
-            margin-left: 4px;
-            white-space: nowrap;
-        }
-        .srp-app-launch__roles {
-            border-top: 1px solid rgba(255,255,255,.12);
-            padding: 24px 0;
-            margin-bottom: 12px;
-        }
-        .srp-app-launch__roles h3 { font-size: 21px; color:#fff; margin:0 0 14px; }
-        .srp-app-launch__roles p { color:#c5d6e8; font-size:14px; line-height:1.65; margin: 9px 0; }
-        .srp-app-launch__roles strong { color:#e6f5ff; }
-        .srp-app-launch__roles .srp-app-launch__roles-note { color:#92a8bf; margin-top:17px; }
-        .srp-app-launch__download { border-color:rgba(25,191,255,.5);background:linear-gradient(135deg,#19bfff,#1255a0);color:#071d3d; }
-        .srp-app-launch__download:disabled { color:#071d3d;-webkit-text-fill-color:#071d3d; }
-        @media (max-width: 470px) { .srp-app-launch__tag {margin:8px 0 0;display:table;} }
-        .app-hero { text-align: center; padding: 40px 20px; }
-        .app-hero h1 { font-size: 42px; color: var(--accent-color); margin-bottom: 10px; font-weight: 800; }
-        .app-hero h2 { font-size: 20px; color: #fff; margin-bottom: 20px; font-weight: 400; }
-        .app-hero p { font-size: 18px; color: var(--text-muted); max-width: 600px; margin: 0 auto 30px; line-height: 1.6; }
-    </style>
+body.srp-premium-page .futsfera-page {max-width:1240px;width:100%;margin:auto;padding:clamp(24px,5vw,64px) clamp(16px,3vw,32px);box-sizing:border-box;color:#d8e5f2}
+.futsfera-page *{box-sizing:border-box}
+.futsfera-hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(24px,4vw,56px);padding:24px 0 56px}
+.futsfera-hero img{display:block;width:100%;height:auto;border-radius:10px}
+.futsfera-eyebrow{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700;color:#49c9f4;margin:0 0 16px}
+.futsfera-page h1{font-size:clamp(30px,3.8vw,48px);line-height:1.15;color:white;margin:0 0 20px}
+.futsfera-page h2{font-size:clamp(24px,3vw,34px);line-height:1.2;color:white;margin:0 0 24px}
+.futsfera-page h3{font-size:22px;color:#67d6fb;margin:0 0 12px}
+.futsfera-page p,.futsfera-page li{font-size:16px;line-height:1.7;color:#c5d6e8}
+.futsfera-block{padding:40px 0;border-top:1px solid #263d55}
+.futsfera-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.futsfera-feature{padding:28px;background:#14243a;border:1px solid #29465e;border-radius:12px}
+.futsfera-feature ul{padding-left:20px;margin:16px 0 0}
+.futsfera-roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.futsfera-roles article{border-top:2px solid #2685b0;padding:20px 0 0}
+.futsfera-roles h3{font-size:19px;color:white}
+.futsfera-action{background:#10283f;border:1px solid #285676;border-radius:14px;padding:clamp(24px,4vw,48px);text-align:center;margin:16px 0 40px}
+.futsfera-action h2{margin-bottom:14px}
+.futsfera-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:26px auto 12px}
+body.srp-premium-page .futsfera-page .futsfera-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 22px;border-radius:8px;font:inherit;font-weight:700;font-size:15px;text-align:center;text-decoration:none;line-height:1.4;border:1px solid #39b6e7;max-width:100%;white-space:normal}
+body.srp-premium-page .futsfera-page .futsfera-download{background:#147fb7;color:#fff}
+body.srp-premium-page .futsfera-page .futsfera-download:disabled{opacity:.55;cursor:not-allowed}
+body.srp-premium-page .futsfera-page .futsfera-vk{background:transparent;color:#8ee4ff}
+body.srp-premium-page .futsfera-page .futsfera-vk:hover{background:#16425e}
+.futsfera-page .futsfera-note{font-size:13px;color:#aabed2}
+.futsfera-page .futsfera-legal{margin:0 auto 24px;max-width:850px;padding:20px 0;text-align:center;border-top:1px solid #263d55}
+.futsfera-page .futsfera-legal h2{font-size:21px;margin-bottom:12px}
+.futsfera-page .futsfera-legal p{font-size:14px}
+.futsfera-page .futsfera-legal a{color:#9feaff;text-decoration:underline;text-underline-offset:4px}
+.futsfera-page .legal-note{font-size:12px;text-align:center;color:#aabed2}
+@media(max-width:768px){.futsfera-hero,.futsfera-grid,.futsfera-roles{grid-template-columns:1fr}.futsfera-hero{padding-top:8px;gap:24px}.futsfera-feature{padding:20px}.futsfera-actions{flex-direction:column}.futsfera-block{padding:28px 0}}
+</style>
     <link rel="stylesheet" href="css/site-premium-theme.css?v=2.0">
     <link rel="canonical" href="https://srp-vlg.ru/app.html">
     <link rel="stylesheet" href="css/srp-mobile-fixes.css?v=1">
@@ -268,82 +74,50 @@
         </div>
     </header>
 
-    <section class="section">
-        <div class="container">
-            <div class="app-hero srp-futsfera-hero">
-                <img class="srp-futsfera-logo" src="assets/futsfera-logo.webp?v=20261109" width="1774" height="887" alt="ФутСфера — футбольная платформа. Утверждённый логотип с футбольным мячом и голубой орбитой." fetchpriority="high" decoding="async">
-                <h1 class="srp-futsfera-visually-hidden">ФутСфера — футбольная платформа</h1>
-                <p>Одно приложение — два направления: «Летопись» для сохранения истории футбольных команд и «Спорт-Учёт» для управления футбольной школой. Общая регистрация, разные возможности в зависимости от роли пользователя.<br><br><strong style="color: #19bfff;">Платформа находится в разработке. Установка пока недоступна.</strong></p>
+    <main class="futsfera-page">
+        <section class="futsfera-hero" aria-labelledby="futsfera-title">
+            <img src="assets/futsfera-logo.webp?v=20261109" width="1774" height="887" alt="???????? ? ?????????? ?????????" fetchpriority="high" decoding="async">
+            <div>
+                <div class="futsfera-eyebrow">???????? ? ????????? ? ???????</div>
+                <h1 id="futsfera-title">?????????? ???????. ?????????? ????????. ? ????? ?????????.</h1>
+                <p>???????? ????????? ??? ?????????? ??????, ?????????? ????, ???????? ? ?????????. ???? ??????? ?????? ?????????? ??? ???????????.</p>
             </div>
-
-            <!-- SRP_APP_LAUNCH_START -->
-            <section class="srp-app-launch" aria-labelledby="srp-launch-title">
-
-                <div class="srp-app-launch__eyebrow">
-                    ФутСфера · Готовимся к запуску
-                </div>
-
-                <h2 id="srp-launch-title" class="srp-app-launch__title">
-                    Одна платформа для футбольных команд и школ
-                </h2>
-
-                <p class="srp-app-launch__description">
-                    «ФутСфера» объединяет два направления: открытый футбольный архив и инструменты
-                    для повседневной работы футбольных школ.
-                </p>
-
-                <div class="srp-app-launch__grid">
-                    <article class="srp-app-launch__feature srp-app-launch__feature--pillar">
-                        <span class="srp-app-launch__check" aria-hidden="true">01</span>
-                        <div>
-                            <h3>Летопись</h3>
-                            <p>Всё, что сохраняет футбольную историю команды:</p>
-                            <ul style="margin: 10px 0 0; padding-left: 20px; line-height: 1.7;">
-                                <li>Матчи и турниры</li>
-                                <li>История команд и соперников</li>
-                                <li>Статистика игроков и достижения</li>
-                                <li>Номинации и рекорды</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="srp-app-launch__feature srp-app-launch__feature--pillar">
-                        <span class="srp-app-launch__check" aria-hidden="true">02</span>
-                        <div>
-                            <h3>Спорт-Учёт</h3>
-                            <p>Рабочие инструменты тренеров и руководителей:</p>
-                            <ul style="margin: 10px 0 0; padding-left: 20px; line-height: 1.7;">
-                                <li>Учёт воспитанников и групп</li>
-                                <li>Планирование тренировок</li>
-                                <li>Посещаемость и расписание</li>
-                                <li>Абонементы и платежи</li>
-                                <li>Аренда спортивных объектов</li>
-                            </ul>
-                        </div>
-                    </article>
-                </div>
-                <div class="srp-app-launch__roles">
-                    <h3>Для кого «ФутСфера»</h3>
-                    <p><strong>Родителям и болельщикам</strong> — просмотр футбольной истории команд. <strong>Тренерам и руководителям</strong> — работа с командами и инструментами учёта.</p>
-                    <p class="srp-app-launch__roles-note">Одна учётная запись объединяет оба направления платформы. Информация о запуске будет опубликована отдельно.</p>
-                </div>
-
-                <div class="srp-app-launch__action">
-                    <button
-                        type="button"
-                        class="srp-app-launch__download"
-                        disabled
-                        aria-disabled="true">
-                        Установка пока недоступна
-                    </button>
-
-                    <p class="srp-app-launch__note">
-                        После выхода «ФутСферы» здесь появится подтверждённая ссылка на установку.
-                    </p>
-                </div>
-
-            </section>
-            <!-- SRP_APP_LAUNCH_END -->
-            <div style="max-width:850px;margin:30px auto 0;padding:22px 25px;border:1px solid rgba(25,191,255,.35);border-radius:12px;background:rgba(25,191,255,.045);text-align:center">
+        </section>
+        <section class="futsfera-block" aria-labelledby="directions-title">
+            <h2 id="directions-title">??? ???????????. ???? ???????.</h2>
+            <div class="futsfera-grid">
+                <article class="futsfera-feature">
+                    <h3>????????</h3>
+                    <p>?????????? ??????? ???????</p>
+                    <ul><li>????? ? ???????</li><li>??????? ?????? ? ??????????</li><li>?????????? ???????????</li><li>????????? ? ??????????</li><li>??? ?????</li></ul>
+                </article>
+                <article class="futsfera-feature">
+                    <h3>?????-????</h3>
+                    <p>?????????? ?????????? ??????</p>
+                    <ul><li>???????????? ? ??????</li><li>?????????? ? ??????????</li><li>???? ????????????</li><li>?????????? ? ???????</li><li>?????? ?????????? ????????</li></ul>
+                </article>
+            </div>
+        </section>
+        <section class="futsfera-block" aria-labelledby="roles-title">
+            <h2 id="roles-title">??? ???? ??????? ????????</h2>
+            <div class="futsfera-roles">
+                <article><h3>????????? ? ???????????</h3><p>??????? ?? ?????????? ???????? ??????? ? ???????????? ???????.</p></article>
+                <article><h3>????????</h3><p>?????????????? ????????????? ??????? ? ????? ???? ?????????????.</p></article>
+                <article><h3>????????????? ?????????? ????</h3><p>????????? ????????, ???????????, ???????????? ? ??????? ???????????.</p></article>
+            </div>
+        </section>
+        <section class="futsfera-action" aria-labelledby="download-title">
+            <div class="futsfera-eyebrow">?????? ???????</div>
+            <h2 id="download-title">????????? ? ???????</h2>
+            <p>??????? ?? ????????? ?????????, ???????????? ? ????????? ???????.</p>
+            <div class="futsfera-actions">
+                <!-- Replace disabled button with a download link when the verified APK is published. -->
+                <button id="futsfera-download" class="futsfera-button futsfera-download" type="button" disabled aria-describedby="apk-note">??????? ?????????? ??? Android</button>
+                <a class="futsfera-button futsfera-vk" href="https://vk.ru/club243212402" target="_blank" rel="noopener noreferrer">??????? ?? ????????? ?????????</a>
+            </div>
+            <p id="apk-note" class="futsfera-note">Android ? APK ? ?????????? ?????? ???????? ????? ?????????? ?????.</p>
+        </section>
+            <div class="futsfera-legal">
                 <h2 style="color:#fff;margin:0 0 9px;font-size:21px">Правовая информация о «ФутСфере»</h2>
                 <p style="color:#cbdbea;font-size:14px;line-height:1.65;margin:0 0 16px">Условия использования ФутСферы опубликованы. Оферта вступает в силу с момента официального опубликования. Платные функции будут доступны после их запуска и активации подписки.</p>
                 <a href="documents.html#futsfera" style="color:#9feaff;text-decoration:underline;text-underline-offset:4px;font-weight:700">Документы и условия использования</a>
@@ -355,8 +129,7 @@
                 Условия платного доступа и порядок получения расчётных документов будут опубликованы до начала продаж.
             </p>
 
-        </div>
-    </section>
+    </main>
 
     <footer class="footer">
         <div class="container"><p>АНО «Спорт-Ревю Поволжья» | ИНН 3460088602</p></div>
