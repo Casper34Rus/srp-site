@@ -24,15 +24,15 @@
         function getTrophyImage(title) {
             const t = title.toLowerCase();
             // Жесткое распределение наших 4 картинок
-            if (t.includes('mvp')) return 'assets/award-mvp.jpg'; // Золотой мяч на подставке
-            if (t.includes('воля')) return 'assets/award-globe.jpg'; // Мяч на ножках
-            if (t.includes('прогресс')) return 'assets/award-boot.jpg'; // Золотая бутса
-            if (t.includes('открытие')) return 'assets/award-wreath.jpg'; // Лавровый венок
+            if (t.includes('mvp')) return 'assets/award-mvp.webp'; // Золотой мяч на подставке
+            if (t.includes('воля')) return 'assets/award-globe.webp'; // Мяч на ножках
+            if (t.includes('прогресс')) return 'assets/award-boot.webp'; // Золотая бутса
+            if (t.includes('открытие')) return 'assets/award-wreath.webp'; // Лавровый венок
             
             // Если появится номинация "Бомбардир", дадим ей бутсу
-            if (t.includes('бомбардир')) return 'assets/award-boot.jpg';
+            if (t.includes('бомбардир')) return 'assets/award-boot.webp';
 
-            return 'assets/award-mvp.jpg'; // Картинка по умолчанию
+            return 'assets/award-mvp.webp'; // Картинка по умолчанию
         }
 
         nominations.forEach(n => {

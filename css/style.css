@@ -961,10 +961,10 @@ th, td {
 /* 2. На мобильных (ширина <= 768px) показываем блок и ровняем фото по лицу */
 @media (max-width: 768px) {
     .mobile-only-section,
-    div:has(> img[src="assets/coach.jpg"]) {
+    div:has(> img[src="assets/coach.webp"]) {
         display: block !important;
     }
-    img[src="assets/coach.jpg"] {
+    img[src="assets/coach.webp"] {
         object-fit: cover !important;
         object-position: top center !important; /* Это поднимет лицо наверх */
         height: 350px !important; /* Чуть увеличим высоту, чтобы лицо точно влезло */
