@@ -116,7 +116,7 @@ body.archive-page .section-title {
 }
 
 body.archive-page .section-title::before {
-    content: "SPORT REVIEW  /  FOOTBALL ARCHIVE";
+    content: "СПОРТ-РЕВЮ / ФУТБОЛЬНАЯ ЛЕТОПИСЬ";
     display: block;
     color: var(--archive-gold);
     font-size: 10px;
