@@ -13,6 +13,19 @@
     <link rel="stylesheet" href="css/srp-mobile-fixes.css?v=1">
     <link rel="stylesheet" href="/css/new-year-2027.css?v=3">
     <script defer src="/js/new-year-2027.js?v=3"></script>
+    <style>
+        body.archive-page .table-container > #tournaments-table { width: 100%; min-width: 0; max-width: 100%; table-layout: fixed; }
+        body.archive-page #tournaments-table th, body.archive-page #tournaments-table td { text-align: left; vertical-align: middle; white-space: normal; overflow-wrap: anywhere; }
+        #tournaments-table th:nth-child(1) { width: 20%; }
+        #tournaments-table th:nth-child(2) { width: 55%; }
+        #tournaments-table th:nth-child(3) { width: 25%; }
+        @media (max-width: 600px) {
+            body.archive-page #tournaments-table th, body.archive-page #tournaments-table td { padding: 10px 8px; font-size: 13px; }
+            #tournaments-table th:nth-child(1) { width: 24%; }
+            #tournaments-table th:nth-child(2) { width: 48%; }
+            #tournaments-table th:nth-child(3) { width: 28%; }
+        }
+    </style>
 </head>
 <body class="archive-page srp-premium-page">
     <header class="header">
@@ -46,7 +59,7 @@
                             <th>Сезон</th>
                             <th>Турнир</th>
                             <th>Город</th>
-                            <th>Организатор</th>
+
                         </tr>
                     </thead>
                     <tbody></tbody>
@@ -72,7 +85,7 @@
         <!-- END_SRP_LEGAL_FOOTER_V1 -->
     </footer>
     <script src="js/data.js?v=20261227"></script>
-    <script src="js/tournaments.js"></script>
+    <script src="js/tournaments.js?v=20261228"></script>
 <a class="srp-mobile-cta" href="index.html#join">
     Записать ребёнка на тренировку
 </a>

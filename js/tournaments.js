@@ -29,7 +29,7 @@
                 <td>${t.season}</td>
                 <td><strong>${t.name}</strong></td>
                 <td>${t.city || '—'}</td>
-                <td>${t.organizer || '—'}</td>
+
             `;
             
             tr.onclick = () => {
@@ -49,7 +49,7 @@
                     <div class="modal-section">
                         <p><strong>Сезон:</strong> ${t.season}</p>
                         <p><strong>Город:</strong> ${t.city}</p>
-                        <p><strong>Организатор:</strong> ${t.organizer || '—'}</p>
+
                     </div>
                     <div class="modal-section">
                         <h4>Статистика в турнире</h4>
@@ -65,6 +65,6 @@
             tbody.appendChild(tr);
         });
     } catch (e) {
-        tbody.innerHTML = `<tr><td colspan="4">Ошибка: ${e.message}</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="3">Ошибка: ${e.message}</td></tr>`;
     }
 });
