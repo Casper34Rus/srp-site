@@ -106,7 +106,7 @@
     if (!styleLink) {
       styleLink = document.createElement("link");
       styleLink.rel = "stylesheet";
-      styleLink.href = "/css/cookie-consent.css?v=4";
+      styleLink.href = "/css/cookie-consent.css?v=5";
       document.head.appendChild(styleLink);
     }
 
