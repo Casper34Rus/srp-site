@@ -84,10 +84,32 @@
 }
     </script>
 
+    <style>
+      html.srp-new-year-loading body.srp-premium-page:not(.archive-page) .hero {
+        background: #061a38 !important;
+      }
+    </style>
+    <script>
+      (function () {
+        var file = '/assets/hero-football-2026.jpg';
+        try {
+          var p = new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Volgograd',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+          var key = Number(p.find(function(x){return x.type==='month';}).value)*100 + Number(p.find(function(x){return x.type==='day';}).value);
+          if (key >= 1203 || key <= 220) {
+            file = '/assets/srp-new-year-2027-v3.webp';
+            document.documentElement.classList.add('srp-new-year-loading');
+            setTimeout(function(){document.documentElement.classList.remove('srp-new-year-loading');},10000);
+          }
+        } catch(e) {}
+        var preload = document.createElement('link');
+        preload.rel = 'preload'; preload.as = 'image'; preload.href = file;
+        preload.setAttribute('fetchpriority','high');
+        document.head.appendChild(preload);
+      })();
+    </script>
     <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/site-premium-theme.css?v=2.1">
     <link rel="canonical" href="https://srp-vlg.ru/">
-    <link rel="preload" as="image" href="assets/hero-football-2026.jpg" fetchpriority="high">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ru_RU">
     <meta property="og:site_name" content="Спорт-Ревю Поволжья">
@@ -321,7 +343,7 @@
       }
     </style>
     <link rel="stylesheet" href="/css/new-year-2027.css?v=4">
-    <script defer src="/js/new-year-2027.js?v=5"></script>
+    <script defer src="/js/new-year-2027.js?v=6"></script>
 </head>
 <body class="srp-premium-page">
     
@@ -334,7 +356,7 @@
     <header class="header">
         <div class="container header-content">
             <div class="logo">
-                <img src="assets/logo-main.png" alt="Логотип футбольной школы Спорт-Ревю Поволжья" onerror="this.style.display='none'">
+                <img src="assets/logo-header-160.png" style="background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;" alt="Логотип футбольной школы Спорт-Ревю Поволжья" onerror="this.style.display='none'">
                 <h1>Спорт-Ревю<br>Поволжья</h1>
             </div>
             <nav class="nav">

@@ -11,7 +11,7 @@
     return '';
   }
   const themes = {
-    'new-year': ['srp-new-year-2027-v2.webp',1670,775,''],
+    'new-year': ['srp-new-year-2027-v3.webp',1670,775,''],
     'feb-23': ['srp-feb-23.webp',1424,712,'С Днём защитника Отечества!'],
     'march-8': ['srp-march-8.webp',1424,712,'С 8 Марта!'],
     'may-9': ['srp-may-9.webp',1424,712,'С Днём Победы!'],
@@ -39,16 +39,18 @@
     if(!/^\/(?:index\.html)?$/.test(location.pathname))return;
     const hero=document.querySelector('.hero');if(!hero)return;
     const [file,width,height,greeting]=themes[current];
-    const img=new Image();img.alt=greeting;img.width=width;img.height=height;img.className='srp-holiday-banner';
+    const img=new Image();img.fetchPriority="high";img.alt=greeting;img.width=width;img.height=height;img.className='srp-holiday-banner';
     img.onload=()=>{
       if(token!==generation)return;
       banner=img;hero.prepend(img);document.body.classList.add('srp-holiday');
+      document.documentElement.classList.remove('srp-new-year-loading');
       if(current!=='new-year')document.body.classList.add('srp-holiday-photo');
       if(current==='new-year'&&strip&&originalStrip.includes('НАБОР')){
         const year=Number(new Intl.DateTimeFormat('en',{timeZone:'Europe/Volgograd',year:'numeric'}).format(new Date()))+(Number(new Intl.DateTimeFormat('en',{timeZone:'Europe/Volgograd',month:'numeric'}).format(new Date()))===12?1:0);
         strip.classList.add('srp-holiday-strip');strip.textContent='❄ С Новым '+year+' годом! Счастья, здоровья и больших спортивных побед! ❄';
       }
     };
+    img.onerror=()=>{if(token===generation){document.documentElement.classList.remove('srp-new-year-loading');active=undefined;}};
     img.src='/assets/'+file;
   }
   refresh();
