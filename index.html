@@ -423,11 +423,35 @@
             </div>
 
             <!-- Галерея -->
-            <h2 class="section-title" style="margin-top: 60px; font-size: 24px;">Наша команда</h2>
-            <div class="photo-gallery">
+            <h2 class="section-title" id="team" style="margin-top: 60px; font-size: 24px;">Наша команда</h2>
+            <style>
+                body.srp-premium-page:not(.archive-page) .photo-gallery.team-collage {
+                    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+                    grid-template-rows: repeat(2, minmax(0, 1fr));
+                    aspect-ratio: 2 / 1;
+                    gap: 16px;
+                }
+                body.srp-premium-page .photo-gallery.team-collage img {
+                    height: 100%; min-height: 0; display: block; object-fit: cover;
+                }
+                .team-collage .team-main { grid-row: span 2; }
+                @media (max-width: 768px) {
+                    body.srp-premium-page:not(.archive-page) .photo-gallery.team-collage {
+                        grid-template-columns: repeat(2, minmax(0, 1fr));
+                        grid-template-rows: auto auto;
+                        aspect-ratio: auto;
+                        gap: 10px;
+                    }
+                    body.srp-premium-page .photo-gallery.team-collage img {
+                        height: auto; aspect-ratio: 4 / 3;
+                    }
+                    .team-collage .team-main { grid-column: 1 / -1; grid-row: auto; }
+                }
+            </style>
+            <div class="photo-gallery team-collage">
+                <img class="team-main" loading="lazy" decoding="async" src="assets/team3.jpg" alt="Детская футбольная команда">
                 <img loading="lazy" decoding="async" src="assets/team.jpg" alt="Команда Спорт-Ревю Поволжья на тренировке">
                 <img loading="lazy" decoding="async" src="assets/team2.jpg" alt="Юные футболисты на игре">
-                <img loading="lazy" decoding="async" src="assets/team3.jpg" alt="Детская футбольная команда">
             </div>
 
 
