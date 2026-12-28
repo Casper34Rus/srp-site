@@ -11,7 +11,7 @@
     return '';
   }
   const themes = {
-    'new-year': ['srp-new-year-2027.webp',1670,775,''],
+    'new-year': ['srp-new-year-2027-v2.webp',1670,775,''],
     'feb-23': ['srp-feb-23.webp',1424,712,'С Днём защитника Отечества!'],
     'march-8': ['srp-march-8.webp',1424,712,'С 8 Марта!'],
     'may-9': ['srp-may-9.webp',1424,712,'С Днём Победы!'],
