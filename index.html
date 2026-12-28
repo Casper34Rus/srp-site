@@ -142,7 +142,11 @@
         text-align: center;
       }
       .srp-news-card__heading {
-        margin: 0 0 15px;
+        min-height: 54px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
         color: #f5d56e;
         font-size: 21px;
         font-weight: 750;
@@ -155,8 +159,9 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        justify-content: center;
+        justify-content: flex-start;
         gap: 14px;
+        padding-top: 16px;
       }
       .srp-news-card__body p {
         margin: 0;
@@ -192,17 +197,6 @@
       .srp-news-card__bottom { margin-top: auto; }
       #vk_groups { justify-content: flex-start; }
       #vk_groups .srp-news-card__link { margin-top: auto; }
-      .srp-news-card__heading {
-        min-height: 54px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin-bottom: 0;
-      }
-      .srp-news-card__body {
-        justify-content: flex-start;
-        padding-top: 16px;
-      }
       .srp-news-card__secondary { color: #dfecff; font-size: 12px; text-underline-offset: 3px; }
       .srp-news-card__logo {
         width: 100%;
