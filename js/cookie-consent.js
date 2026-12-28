@@ -89,7 +89,7 @@
     if (!banner) return;
     banner.hidden = false;
     var accept = banner.querySelector("[data-consent-accept]");
-    if (accept) accept.focus();
+    if (accept) accept.focus({ preventScroll: true });
   }
 
   function updateSettingsButton() {
@@ -106,7 +106,7 @@
     if (!styleLink) {
       styleLink = document.createElement("link");
       styleLink.rel = "stylesheet";
-      styleLink.href = "/css/cookie-consent.css?v=5";
+      styleLink.href = "/css/cookie-consent.css?v=6";
       document.head.appendChild(styleLink);
     }
 
@@ -144,7 +144,7 @@
     });
 
     document.body.appendChild(banner);
-    document.body.appendChild(settings);
+    (document.querySelector("footer") || document.body).appendChild(settings);
     updateSettingsButton();
   }
 
