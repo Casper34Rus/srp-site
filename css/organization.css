@@ -1,0 +1,95 @@
+/* WEB-ANO-01: isolated organization page, using the existing SRP palette. */
+body.ano-body .logo .ano-site-name{font-weight:800;font-size:17px;line-height:1.15;color:var(--srp-white)}
+.ano-page{--ano-blue:#a5dcff;--ano-line:rgba(151,187,223,.22);padding-top:34px;padding-bottom:72px;color:var(--srp-white);line-height:1.65}
+.ano-page *{box-sizing:border-box}
+.ano-page h1,.ano-page h2,.ano-page h3{margin:0;color:var(--srp-white);line-height:1.18;letter-spacing:-.025em}
+.ano-page p{margin:0;color:#c5d1e1;font-size:16px}
+.ano-page .ano-kicker{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:var(--ano-blue);margin:0 0 10px}
+.ano-hero{display:grid;grid-template-columns:1.5fr .8fr;align-items:center;gap:40px;padding:48px clamp(24px,4vw,60px);background:radial-gradient(ellipse at 87% 45%,#23466e 0%,transparent 56%),#101e35;border:1px solid var(--ano-line);border-radius:var(--srp-radius)}
+.ano-hero h1{font-size:clamp(34px,4.4vw,60px);max-width:730px}
+.ano-hero .ano-lead{font-size:clamp(20px,2.1vw,27px);line-height:1.35;color:#e5effa;margin:18px 0 12px;font-weight:600}
+.ano-hero-copy>p:not(.ano-kicker){max-width:650px}
+.ano-emblem{display:grid;place-items:center;min-width:0}
+.ano-emblem img{display:block;width:min(100%,270px);height:auto;object-fit:contain}
+.ano-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
+.ano-page a{color:var(--ano-blue);text-underline-offset:4px}
+.ano-page a:focus-visible{outline:2px solid #f5d98b;outline-offset:4px}
+.ano-page .ano-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#a5dcff;color:#0b1a2c;border:1px solid #a5dcff;border-radius:8px;padding:10px 20px;font-weight:700;text-decoration:none}
+.ano-page .ano-button:hover{background:#d4ecff;color:#0b1a2c}
+.ano-link{font-weight:650;text-decoration:underline}
+.ano-anchor-nav{display:flex;flex-wrap:wrap;gap:8px 20px;border-bottom:1px solid var(--ano-line);padding:16px 0;margin:0 0 30px}
+.ano-anchor-nav a{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px;color:#c5d1e1;font-size:14px;text-decoration:none}
+.ano-anchor-nav a:hover,.ano-card-links a:hover{color:#fff;text-decoration:underline}
+.ano-section{padding:32px 0 38px;scroll-margin-top:100px;border-bottom:1px solid var(--ano-line)}
+.ano-section:last-child{border-bottom:0}
+.ano-section h2{font-size:clamp(28px,3vw,39px);margin-bottom:18px}
+.ano-intro{max-width:750px;margin-bottom:22px!important}
+.ano-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ano-card,.ano-panel,.ano-doc{background:var(--srp-card);border:1px solid var(--ano-line);border-radius:12px;min-width:0}
+.ano-card{overflow:hidden;display:flex;flex-direction:column}
+.ano-media{aspect-ratio:16/10;background:#0c1a2e;display:grid;place-items:center;overflow:hidden}
+.ano-media>img{display:block;width:100%;height:100%;object-fit:cover}
+.ano-media-brand>img{object-fit:contain;padding:12px}
+.ano-media-analytics{position:relative;background:radial-gradient(ellipse,#244b6f,#0e223a);align-content:center}
+.ano-media-analytics svg{width:88%;max-height:85%;display:block}
+.ano-media-analytics>span{font-size:10px;color:#c5d1e1;text-align:center;padding:0 8px 9px}
+.ano-card-body{display:flex;flex-direction:column;flex:1;padding:22px}
+.ano-card-body h3,.ano-panel h3,.ano-contact h3{font-size:22px;margin:0 0 12px}
+.ano-page .ano-status{font-size:12px;color:#c4e5ff;font-weight:650;display:flex;align-items:center;gap:7px;line-height:1.4;margin-bottom:12px}
+.ano-status span{width:7px;height:7px;border-radius:50%;background:#79bdf0;flex-shrink:0}
+.ano-status-live span{background:#7bd4ae}.ano-status-dev span{background:#d7b45a}
+.ano-card-links{display:grid;gap:4px;margin-top:auto;padding-top:18px}
+.ano-card-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;text-decoration:none;font-size:14px;font-weight:700;border-top:1px solid var(--ano-line);padding:8px 0}
+.ano-timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;margin:24px 0 0;gap:0}
+.ano-timeline li{position:relative;border-top:2px solid #497cac;padding:23px 20px 8px 0}
+.ano-timeline li::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:#a5dcff}
+.ano-timeline li.ano-future{border-top-style:dashed}
+.ano-timeline time{display:block;color:var(--ano-blue);font-size:14px;font-weight:700;margin-bottom:8px}
+.ano-timeline h3{font-size:19px;margin-bottom:8px}
+.ano-timeline p{font-size:14px}
+.ano-results{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ano-panel{padding:24px}
+.ano-partnership{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;padding:32px 26px;background:#11243d;border:1px solid var(--ano-line);border-radius:12px;margin:28px 0}
+.ano-directions{margin:18px 0 0;padding-left:20px;color:#d9e5f4}
+.ano-directions li{padding:4px 0}
+.ano-contact{padding:24px;background:#0b1a2d;border:1px solid var(--ano-line);border-radius:10px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;min-width:0}
+.ano-contact h3{margin:0}
+.ano-email{overflow-wrap:anywhere}
+.ano-documents{display:grid;gap:10px}
+.ano-page .ano-doc{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;gap:16px;text-decoration:none;color:#edf5ff;min-height:68px}
+.ano-doc:hover{border-color:#a5dcff}
+.ano-doc small{display:block;color:#a9b9cf;font-size:13px;font-weight:400;margin-top:4px}
+.ano-doc>span:last-child{color:var(--ano-blue)}
+.ano-report-panel{margin-top:20px}
+.ano-report-years{margin:18px 0}
+.ano-report-years>div{display:grid;grid-template-columns:100px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--ano-line)}
+.ano-report-years dt{font-weight:700;color:#e5effa}
+.ano-report-years dd{margin:0;color:#c5d1e1}
+.ano-details{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin:0}
+.ano-details>div{border-bottom:1px solid var(--ano-line);padding:14px 0;min-width:0}
+.ano-details .ano-wide{grid-column:1/-1}
+.ano-details dt{color:#a9b9cf;font-size:13px;margin:0 0 4px}
+.ano-details dd{margin:0;color:#edf5ff;overflow-wrap:anywhere}
+.ano-page section[id]{scroll-margin-top:120px}
+@media(max-width:900px){.ano-card-body{padding:16px}.ano-hero{gap:20px}.ano-projects{gap:12px}}
+@media(max-width:768px){
+ .ano-page{padding-top:18px;padding-bottom:32px}
+ .ano-page section[id]{scroll-margin-top:180px}
+ .ano-hero{grid-template-columns:1fr;padding:26px 20px;gap:18px}
+ .ano-emblem{grid-row:1;justify-content:start}.ano-emblem img{width:105px}
+ .ano-anchor-nav{gap:0 16px;margin-bottom:12px;padding:10px 0}
+ .ano-section{padding:24px 0 30px}
+ .ano-projects,.ano-results,.ano-partnership,.ano-details{grid-template-columns:1fr}
+ .ano-projects{gap:16px}.ano-card-body{padding:20px}
+ .ano-timeline{grid-template-columns:1fr;margin-left:6px}
+ .ano-timeline li{border-top:0;border-left:2px solid #497cac;padding:0 0 24px 22px}
+ .ano-timeline li::before{top:4px;left:-6px}
+ .ano-timeline li.ano-future{border-left-style:dashed}
+ .ano-partnership{padding:22px 18px;margin:20px 0}
+ .ano-panel,.ano-contact{padding:18px}
+ .ano-report-years>div{grid-template-columns:1fr;gap:3px}
+ .ano-details .ano-wide{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){html:has(body.ano-body){scroll-behavior:auto}}
+body.ano-body .logo .ano-site-name{color:var(--srp-gold-light);letter-spacing:.8px;line-height:1.2}@media(max-width:768px){body.ano-body{padding-bottom:0}}
+.ano-emblem img{border-radius:50%}
