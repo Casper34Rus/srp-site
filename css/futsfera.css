@@ -1,0 +1,51 @@
+/* WEB-FUT-01: extension of the existing SRP premium theme. */
+body.srp-premium-page.futsfera-site .logo .fut-brand {color:var(--srp-gold-light);font-size:17px;font-weight:700;line-height:1.2;letter-spacing:.8px}
+body.srp-premium-page .futsfera-page {--fut-ink:#071D3D;--fut-blue:#1255A0;--fut-cyan:#19BFFF;--fut-text:#D8E5F2;max-width:1240px;width:100%;margin:auto;padding:clamp(20px,4vw,48px) clamp(16px,4vw,36px);color:var(--fut-text);overflow-wrap:anywhere}
+.futsfera-page section[id]{scroll-margin-top:24px}
+.futsfera-page h1,.futsfera-page h2,.futsfera-page h3{color:#fff;line-height:1.2;letter-spacing:normal;text-transform:none;text-align:left}
+.futsfera-page h1{font-size:clamp(29px,3.8vw,48px);margin:0 0 20px}
+.futsfera-page h2{font-size:clamp(25px,3vw,36px);margin:0 0 16px}
+.futsfera-page h3{font-size:21px;margin:0 0 12px}
+.futsfera-page p,.futsfera-page li{font-size:16px;line-height:1.65;color:var(--fut-text)}
+.futsfera-page p{margin:0 0 14px}
+.futsfera-page .fut-kicker{color:var(--fut-cyan);font-size:13px;font-weight:700;letter-spacing:.06em;margin-bottom:12px}
+.fut-kicker:empty{display:none}
+.fut-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(12px,3vw,32px) 0 34px}
+.fut-hero>div,.fut-card{min-width:0}
+.futsfera-page .fut-lead{font-size:clamp(17px,2vw,20px)}
+.fut-media{background:var(--fut-ink);border:1px solid var(--srp-border);border-radius:var(--srp-radius);overflow:hidden;box-shadow:var(--srp-shadow)}
+.fut-media img{display:block;width:100%;height:auto;object-fit:contain}
+.fut-media-label{text-align:center;padding:14px;color:var(--fut-text);font-weight:700;border-top:1px solid var(--srp-border)}
+.fut-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0 12px}
+body.srp-premium-page .futsfera-page .fut-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;padding:12px 18px;font:inherit;font-weight:700;text-decoration:none;line-height:1.4;text-align:center;border-radius:9px;border:1px solid var(--fut-cyan);background:transparent;color:var(--fut-text)}
+body.srp-premium-page .futsfera-page .fut-btn:hover:not(:disabled){background:var(--fut-blue);color:#fff}
+body.srp-premium-page .futsfera-page .fut-primary:disabled{background:#29425e;border-color:#7893b3;color:#d8e5f2;cursor:not-allowed}
+.futsfera-page .fut-note{font-size:14px;color:#b9c9dc;line-height:1.6}
+.fut-nav{display:flex;flex-wrap:wrap;gap:4px 10px;padding:12px;border:1px solid var(--srp-border);border-radius:var(--srp-radius);background:var(--srp-card);margin-bottom:20px}
+body.srp-premium-page .futsfera-page .fut-nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:8px;color:var(--fut-text);text-decoration:none;font-weight:600}
+body.srp-premium-page .futsfera-page .fut-nav a:hover{background:var(--fut-blue);color:#fff}
+.fut-status{border-left:3px solid var(--fut-cyan);padding:10px 15px}
+.fut-section{padding:clamp(32px,5vw,62px) 0;border-bottom:1px solid var(--srp-border)}
+.futsfera-page .fut-intro{max-width:780px;margin-bottom:25px}
+.fut-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fut-card,.fut-callout,.fut-steps li,.fut-faq details{background:var(--srp-card);border:1px solid var(--srp-border);border-radius:var(--srp-radius);padding:clamp(18px,2.4vw,28px)}
+.fut-card{display:flex;flex-direction:column;align-items:flex-start}
+.fut-card p:last-child{margin-bottom:0}
+.futsfera-page .fut-result{margin-top:auto;padding-top:12px;border-top:1px solid #39536d;font-size:15px;width:100%}
+.fut-callout{margin-top:20px;background:linear-gradient(120deg,var(--fut-ink),var(--srp-card))}
+.fut-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0;list-style:none;counter-reset:fut-step;margin:20px 0}
+.fut-steps li{counter-increment:fut-step;min-width:0}
+.fut-steps li::before{content:counter(fut-step,decimal-leading-zero);display:block;font-weight:700;color:var(--fut-cyan);margin-bottom:8px}
+.fut-steps strong,.fut-steps span{display:block}
+.fut-steps strong{font-size:18px;color:#fff;margin-bottom:8px}
+.fut-faq{display:grid;gap:10px}
+.fut-faq details{padding:0 18px}
+.fut-faq summary{cursor:pointer;min-height:48px;padding:14px 0;font-weight:700;color:#fff;line-height:1.5}
+.fut-faq details p{padding:0 0 12px}
+.fut-docs{margin:0;padding-left:20px}
+body.srp-premium-page .futsfera-page .fut-link,body.srp-premium-page .fut-docs a{display:inline-block;padding:10px 0;color:#9feaff;text-decoration:underline;text-underline-offset:3px}
+body.srp-premium-page .futsfera-page :focus-visible{outline:3px solid var(--fut-cyan);outline-offset:3px}
+body.srp-premium-page.futsfera-site{padding-bottom:0}
+body.srp-premium-page.futsfera-site .srp-mobile-cta{display:none!important}
+@media(max-width:768px){.futsfera-page section[id]{scroll-margin-top:64px}.fut-hero,.fut-grid,.fut-steps{grid-template-columns:1fr}.fut-hero{gap:20px;padding-top:8px}.fut-media{max-width:540px;width:100%;margin:0 auto}.fut-actions{align-items:stretch}.fut-actions .fut-btn{flex:1 1 220px}.fut-nav{gap:2px 6px;padding:8px}.fut-nav a{font-size:14px}}
+@media(max-width:380px){body.srp-premium-page.futsfera-site .logo .fut-brand{font-size:15px}}
