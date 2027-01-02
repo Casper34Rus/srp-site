@@ -33,9 +33,9 @@ body.srp-premium-page .futsfera-page .fut-nav a:hover{background:var(--fut-blue)
 .fut-card p:last-child{margin-bottom:0}
 .futsfera-page .fut-result{margin-top:auto;padding-top:12px;border-top:1px solid #39536d;font-size:15px;width:100%}
 .fut-callout{margin-top:20px;background:linear-gradient(120deg,var(--fut-ink),var(--srp-card))}
-.fut-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0;list-style:none;counter-reset:fut-step;margin:20px 0}
-.fut-steps li{counter-increment:fut-step;min-width:0}
-.fut-steps li::before{content:counter(fut-step,decimal-leading-zero);display:block;font-weight:700;color:var(--fut-cyan);margin-bottom:8px}
+.fut-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0;list-style:none;margin:20px 0}
+.fut-steps li{min-width:0}
+.fut-steps li::before{content:"\2192";display:block;font-size:23px;line-height:1;font-weight:700;color:var(--fut-cyan);margin-bottom:10px}
 .fut-steps strong,.fut-steps span{display:block}
 .fut-steps strong{font-size:18px;color:#fff;margin-bottom:8px}
 .fut-faq{display:grid;gap:10px}
